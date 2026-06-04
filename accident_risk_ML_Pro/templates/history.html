@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>History</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+
+<style>
+body {
+    background: linear-gradient(135deg, #2c3e50, #4ca1af);
+    color: white;
+}
+.glass {
+    background: rgba(255,255,255,0.1);
+    padding: 20px;
+    border-radius: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container mt-4">
+
+<div class="glass">
+<h2>📜 Prediction History</h2>
+
+<table class="table table-dark table-hover">
+<tr>
+<th>User</th>
+<th>Speed</th>
+<th>Traffic</th>
+<th>Weather</th>
+<th>Road</th>
+<th>Prediction</th>
+<th>Date</th>
+</tr>
+
+{% for row in data %}
+<tr>
+<td>{{ row[1] }}</td>
+<td>{{ row[2] }}</td>
+<td>{{ row[3] }}</td>
+<td>{{ row[4] }}</td>
+<td>{{ row[5] }}</td>
+<td>{{ row[6] }}</td>
+<td>{{ row[7] }}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+<a href="/dashboard" class="btn btn-light">Back</a>
+</div>
+
+</div>
+
+</body>
+</html>
